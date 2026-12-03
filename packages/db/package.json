@@ -1,0 +1,16 @@
+{
+  "name": "@messboard/db",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "@types/node": "^26.6.11"
+  }
+}
