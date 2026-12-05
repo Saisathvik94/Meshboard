@@ -4,13 +4,17 @@
   "type": "module",
   "private": true,
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "dotenv": "^18.0.10",
+    "drizzle-kit": "^0.31.11"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^4.2.0"
   }
 }
